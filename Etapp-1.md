@@ -1,17 +1,17 @@
 # Lihtsad võtted
 + Andmete salvestamine andmebaasi
-+ Andmebaasi andmete esitamine (sh. JOIN lause)
-+ Agregeeritud andmete esitamine
++ Andmebaasi andmete esitamine (sh. JOIN lause) - [SQL view](https://github.com/IHallik/hindamine/blob/master/SQL/message_view.sql)
++ Agregeeritud andmete esitamine - [SQL] (https://github.com/IHallik/hindamine/blob/master/SQL/spMostMessages.sql)
 
 3 \* 1 \* 1.6 = 4.8
 
 # Keskmise keerukusega võtted
 + Andmete surumine (st. data push)
-+ AJAX kasutamine
++ AJAX kasutamine - JS kasutab GET ja POST _request_e, kasutust on võimalike näha [script.js](https://github.com/IHallik/hindamine/blob/master/scripts/script.js) failis.
 
 2 \* 3 \* 1.6 = 9.6
 # Keerukamad võtted
-+ Rakenduse ülesseadmine testkeskkonda(tähtajaline, 2. etapp)
++ Rakenduse ülesseadmine testkeskkonda(tähtajaline, 2. etapp) [https://hindamine.herokuapp.com/](https://hindamine.herokuapp.com/)
 
 1 \* 6 \* 1.2 = 7.2
 
