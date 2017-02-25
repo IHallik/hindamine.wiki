@@ -1,13 +1,13 @@
 # Lihtsad võtted
-+ Andmete salvestamine andmebaasi
++ Andmete salvestamine andmebaasi - toimib läbi [script.js](https://github.com/IHallik/hindamine/blob/master/scripts/script.js), [send.php](https://github.com/IHallik/hindamine/blob/master/send.php) ja [SQL spAddMessage protseduur](https://github.com/IHallik/hindamine/blob/master/SQL/spAddMessage.sql)
 + Andmebaasi andmete esitamine (sh. JOIN lause) - [SQL view](https://github.com/IHallik/hindamine/blob/master/SQL/message_view.sql)
 + Agregeeritud andmete esitamine - [SQL] (https://github.com/IHallik/hindamine/blob/master/SQL/spMostMessages.sql)
 
 3 \* 1 \* 1.6 = 4.8
 
 # Keskmise keerukusega võtted
-+ Andmete surumine (st. data push)
-+ AJAX kasutamine - JS kasutab GET ja POST _request_e, kasutust on võimalike näha [script.js](https://github.com/IHallik/hindamine/blob/master/scripts/script.js) failis.
++ Andmete surumine (st. data push) - toimib läbi [script.js](https://github.com/IHallik/hindamine/blob/master/scripts/script.js) ja [request.php](https://github.com/IHallik/hindamine/blob/master/request.php)
++ AJAX kasutamine - JS kasutab GET ja POST _request_'e, kasutust on võimalike näha [script.js](https://github.com/IHallik/hindamine/blob/master/scripts/script.js) failis.
 
 2 \* 3 \* 1.6 = 9.6
 # Keerukamad võtted
