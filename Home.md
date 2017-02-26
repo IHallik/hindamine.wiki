@@ -1,1 +1,1 @@
-Welcome to the hindamine wiki!
+Welcome to out project wiki!
