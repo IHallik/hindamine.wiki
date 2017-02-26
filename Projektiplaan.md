@@ -101,7 +101,7 @@ Antud etapi pole hetkel midagi planeeritud. Jätame viimased etappid polstriks k
 
 #### Kokku: 37.2
 
-### etappid 5-7
+### etapid 5-7
 * Jooksvad 12
 
 #### Kokku: 24
