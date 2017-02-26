@@ -66,3 +66,4 @@ Lokaalses arenduses kasutame [WAMP]( http://www.wampserver.com/en/)-i mis võima
 * Jõudlustestid (6p)
 
 #Etapp 7
+Antud etapi pole hetkel midagi planeeritud. Jätame viimased kaks nädalat polstriks kui midagi peaks halvasti minema.
