@@ -39,8 +39,6 @@ Lokaalses arenduses kasutame [WAMP]( http://www.wampserver.com/en/)-i mis võima
 ### Keskmise keerukusega võtted:
 * Mitmekeelne kasutajaliides (3 * 1.4 = 4.2p)
 
-### Keerukamad võtted:
-*
 
 ##Kokku: 19.6p
 
@@ -66,4 +64,5 @@ Lokaalses arenduses kasutame [WAMP]( http://www.wampserver.com/en/)-i mis võima
 * Päringute arvu ja mahu piiramine (6p)
 * Automaattestid (6p)
 * Jõudlustestid (6p)
+
 #Etapp 7
