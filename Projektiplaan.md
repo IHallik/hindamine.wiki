@@ -12,6 +12,10 @@ _Kuna 2 tiimi liiget peavad see semester ka lõputööd tegema, planeerisime suu
 
 # Meeskonna ja rolli kirjeldus
 
+* Innar Hallik 
+* Mariana Urvik
+* Oliver Vinkel 
+
 # Funktsionaalsus
 * Postituse tegemine
 * Positutes muutmine
