@@ -1,3 +1,12 @@
+# Funktsionaalsus (kokku 5p)
+* Postituse tegemine
+* Positutes muutmine
+* Postitusele kommenteerimine
+* Konto loomine
+* Administreerivad tööriistade (postituse/kommentaari kustutamine)
+
+
+
 # Etapp 2
 * Andmepaasi muudatused
 * Varasema php kokku viimine andmesi muudatustega  
