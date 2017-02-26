@@ -45,32 +45,45 @@ Esialgne funktsionaalsus on olema kui nüüd lisame kasutajad ja nendega kaasnev
 Antud etapi pole hetkel midagi planeeritud. Jätame viimased kaks nädalat polstriks kui midagi peaks halvasti minema.
 
 
-# Punktid:
-## Etapp 2
-* jooksvad (12p)
-* 40% Funktsionaalsusest (2p)
-   * Postituse tegemine
-   * Postitusele kommenteerimine
-* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 
+### etapp 1
+* Andmete salvestamine andmebaasi – 1.6
+* Andmebaasi andmete esitamine (sh. JOIN lause) – 1.6
+* Agregeeritud andmete esitamine – 1.6
+* Andmete surumine (st. data push) – 4.8
+* AJAX kasutamine – 4.8
+* Rakenduse ülesseadmine testkeskkonda(tähtajaline, 2. etapp)  - 7.2
+* Rakenduse koodirepositooriumi üles seadmine -1
+* Prototüüp – 3 
+* Projektiplaan – 6
+#### kokku: 31.6
+### etapp 2
+* Jooksvad – 12
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele – 1.4
+* Leheosade hilisem laadimine – 1.4
+* interaktiivne ehk rakendusesisene abiinfo– 1.4
+* AJAX viited (bookmarks) – 1.4
+* CDN failide test  – 1.4
+* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust - 4.2
+* mitmekeelne kasutajaliides - 4.2
+* funktsionaalsus - 2
+#### kokku: 29.4
 
-### Lihtsad võtted:
-* interaktiivne ehk rakendusesisene abiinfo (1 * 1.4 = 1.4p)
-
-### Keskmise keerukusega võtted:
-* Mitmekeelne kasutajaliides (3 * 1.4 = 4.2p)
-
-
-##Kokku: 19.6p
-## Etapp 3
-* jooksvad (12p)
-
-### Keskmise keerukusega võtted:
-* Autentimine (3 * 1.2 = 3.6p)
-* Autoriseerimine (3 * 1.2 = 3.6p)
-* AJAX kasutamine (3 * 1.2 = 3.6p)
-* Veebilehe sisu esitamine kaardil (3 * 1.2 = 3.6p)
-
-### Keerukamad võtted:
-* Autentimine ID kaardiga (6 * 1.2 = 7.2p)
-
-##Kokku: 33.6p
+### etapp 3
+* Jooksvad – 12
+* Meldimise - 1.2
+* Autentimine - 3.6
+* Veebilehel sisu esitamine kaardil - 3.6
+* XML-põhiste keelte kooskasutus – 3.6
+* Autoriseerimine – 3.6
+* Funktsionaalsus - 3
+#### Kokku: 30.6
+### etapp 4
+* Jooksvad – 12
+* Päringute arvu ja mahu piiramine  (tähtajaline, 6. etapp) -8.4
+* Automaattestid (tähtajaline, 6. etapp) - 8.4
+* Jõudlustestid (tähtajaline, 6. etapp) - 8.4
+#### Kokku: 37.2
+### etappid 5-7
+* Jooksvad 12
+#### Kokku: 24
+## Kokku: 152.8
