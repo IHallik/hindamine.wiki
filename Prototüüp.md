@@ -1,0 +1,1 @@
+Projekti prototüüp asub siin
