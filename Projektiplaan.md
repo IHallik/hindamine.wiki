@@ -35,16 +35,12 @@ Esialgne funktsionaalsus on olema kui nüüd lisame kasutajad ja nendega kaasnev
  * Admin kasutaja
  
 #Etapp 4
-#Etapp 5
-#Etapp 6
-* Päringute arvu ja mahu piiramine (6p)
-* Automaattestid (6p)
-* Jõudlustestid (6p)
 
-#Etapp 7
+
+#Etapp 6
 Antud etapi pole hetkel midagi planeeritud. Jätame viimased kaks nädalat polstriks kui midagi peaks halvasti minema.
 
-
+# Punktid
 ### etapp 1
 * Andmete salvestamine andmebaasi – 1.6
 * Andmebaasi andmete esitamine (sh. JOIN lause) – 1.6
@@ -55,6 +51,7 @@ Antud etapi pole hetkel midagi planeeritud. Jätame viimased kaks nädalat polst
 * Rakenduse koodirepositooriumi üles seadmine -1
 * Prototüüp – 3 
 * Projektiplaan – 6
+
 #### kokku: 31.6
 ### etapp 2
 * Jooksvad – 12
@@ -66,6 +63,7 @@ Antud etapi pole hetkel midagi planeeritud. Jätame viimased kaks nädalat polst
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust - 4.2
 * mitmekeelne kasutajaliides - 4.2
 * funktsionaalsus - 2
+
 #### kokku: 29.4
 
 ### etapp 3
@@ -76,14 +74,19 @@ Antud etapi pole hetkel midagi planeeritud. Jätame viimased kaks nädalat polst
 * XML-põhiste keelte kooskasutus – 3.6
 * Autoriseerimine – 3.6
 * Funktsionaalsus - 3
+
 #### Kokku: 30.6
 ### etapp 4
+
 * Jooksvad – 12
 * Päringute arvu ja mahu piiramine  (tähtajaline, 6. etapp) -8.4
 * Automaattestid (tähtajaline, 6. etapp) - 8.4
 * Jõudlustestid (tähtajaline, 6. etapp) - 8.4
+
 #### Kokku: 37.2
+
 ### etappid 5-7
 * Jooksvad 12
+
 #### Kokku: 24
 ## Kokku: 152.8
