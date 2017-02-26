@@ -5,6 +5,8 @@
 * PHP
 * MySQL andmebaas
 
+# Meeskonna ja rolli kirjeldus
+
 # Funktsionaalsus (kokku 5p)
 * Postituse tegemine
 * Positutes muutmine
