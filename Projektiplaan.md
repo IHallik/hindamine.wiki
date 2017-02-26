@@ -5,6 +5,9 @@
 * PHP
 * MySQL andmebaas
 
+Meie veebileht hakka töötama LAMP stakil (Linux operating system, the Apache HTTP Server, MySQL database, PHP). Linux server, Apache ja PHP tuleb [Heroku]( https://www.heroku.com/) poolt. MySQL andmebaas on Heroku kolmanda osapoole poolt pakutav teenus milleks on [cleardb]( https://elements.heroku.com/addons/cleardb). 
+Lokaalses arenduses kasutame [WAMP]( http://www.wampserver.com/en/)-i mis võimaldab kasutada Apache-t, PHP ja MySQL andmepaasi Windowsi masinal.
+
 # Meeskonna ja rolli kirjeldus
 
 # Funktsionaalsus (kokku 5p)
@@ -37,6 +40,7 @@
 * Mitmekeelne kasutajaliides (3 * 1.4 = 4.2p)
 
 ### Keerukamad võtted:
+*
 
 ##Kokku: 19.6p
 
