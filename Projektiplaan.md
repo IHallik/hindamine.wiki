@@ -23,17 +23,31 @@
 * Varasema JS ühendamine uue _front end_-iga
 
 
-### Punktid:
-* jooksvad 11
+## Punktid:
+* jooksvad 12
 * 40% Funktsionaalsusest 2
    * Postituse tegemine
    * Postitusele kommenteerimine
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 
 
+### Lihtsad võtted:
+* interaktiivne ehk rakendusesisene abiinfo (1 * 1.4 = 1.4p)
+
+### Keskmise keerukusega võtted:
+* Mitmekeelne kasutajaliides (3 * 1.4 = 4.2p)
+
+### Keerukamad võtted:
+* 
+
 #Etapp 3
 * Kolmanda osapoole autentimine (ja konto loomine)
-* Kaardi kasutamine
-* 
+* Veebilehe sisu esitamine kaardil (3 * 1.2 = 3.6p)
+
+### Keskmise keerukusega võtted:
+* Autentimine (3 * 1.4 = 4.2p)
+
+### Keerukamad võtted:
+* Autentimine ID kaardiga (6 * 1.2 = 7.2p)
 
 #Etapp 4
 #Etapp 5
