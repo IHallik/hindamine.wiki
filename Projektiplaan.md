@@ -37,7 +37,8 @@
 * Mitmekeelne kasutajaliides (3 * 1.4 = 4.2p)
 
 ### Keerukamad võtted:
-* 
+
+##Kokku: 19.6p
 
 #Etapp 3
 
@@ -52,6 +53,8 @@
 
 ### Keerukamad võtted:
 * Autentimine ID kaardiga (6 * 1.2 = 7.2p)
+
+##Kokku: 33.6p
 
 #Etapp 4
 #Etapp 5
