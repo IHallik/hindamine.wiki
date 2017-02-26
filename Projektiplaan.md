@@ -1,0 +1,23 @@
+# Etapp 2
+* Andmepaasi muudatused
+* Varasema php kokku viimine andmesi muudatustega  
+* _Front end_ korralik loomine ja korda seadmine
+* Varasema JS ühendamine uue _front end_-iga
+
+
+## Punktid:
+* jooksvad 11
+* 40% Funktsionaalsusest 2
+   * Postituse tegemine
+   * Postitusele kommenteerimine
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 
+
+#Etapp 3
+* Kolmanda osapoole autentimine (ja konto loomine)
+* Kaarti kasutamine
+* 
+
+#Etapp 4
+#Etapp 5
+#Etapp 6
+#Etapp 7
