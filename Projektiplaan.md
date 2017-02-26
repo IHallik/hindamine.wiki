@@ -10,14 +10,12 @@ Lokaalses arenduses kasutame [WAMP]( http://www.wampserver.com/en/)-i mis võima
 
 # Meeskonna ja rolli kirjeldus
 
-# Funktsionaalsus (kokku 5p)
+# Funktsionaalsus
 * Postituse tegemine
 * Positutes muutmine
 * Postitusele kommenteerimine
 * Konto loomine
 * Administreerivad tööriistade (postituse/kommentaari kustutamine)
-
-
 
 # Etapp 2
 Antud etapis tegeleme põhiliselt sellega, et me saaks _front end_ asjad korda nii, et me ei peaks neid enam tulevikus väga muutma. Teiseks muudame andmebassi vastavaks meie projektiga, sellega kaasnevad vajadus muuta PHP koodi. Kui muudatused nii _fron-_ kui ka _back end_-is on tehtud saab ära teha esimesed kaks funktsionaalsusust, milleks oleksid postituse tegemine ja kommenteerimine.
@@ -27,8 +25,22 @@ Antud etapis tegeleme põhiliselt sellega, et me saaks _front end_ asjad korda n
 * _Front end_ korralik loomine ja korda seadmine
 * Varasema JS ühendamine uue _front end_-iga
 
+#Etapp 3
+Esialgne funktsionaalsus on olema kui nüüd lisame kasutajad ja nendega kaasnevad funktsionaalsused, nimelt konto loomine, postituste muutmine ja admin tööristad. Lisaks plaanime lisada kaarti, keelte toe ja muid mugavus lisasid.
 
-## Punktid:
+#Etapp 4
+#Etapp 5
+#Etapp 6
+* Päringute arvu ja mahu piiramine (6p)
+* Automaattestid (6p)
+* Jõudlustestid (6p)
+
+#Etapp 7
+Antud etapi pole hetkel midagi planeeritud. Jätame viimased kaks nädalat polstriks kui midagi peaks halvasti minema.
+
+
+# Punktid:
+## Etapp 2
 * jooksvad (12p)
 * 40% Funktsionaalsusest (2p)
    * Postituse tegemine
@@ -43,11 +55,7 @@ Antud etapis tegeleme põhiliselt sellega, et me saaks _front end_ asjad korda n
 
 
 ##Kokku: 19.6p
-
-#Etapp 3
-Esialgne funktsionaalsus on olema kui nüüd lisame kasutajad ja nendega kaasnevad funktsionaalsused, nimelt konto loomine, postituste muutmine ja admin tööristad. Lisaks plaanime lisada kaarti, keelte toe ja muid mugavus lisasid.
-
-## Punktid:
+## Etapp 3
 * jooksvad (12p)
 
 ### Keskmise keerukusega võtted:
@@ -60,13 +68,3 @@ Esialgne funktsionaalsus on olema kui nüüd lisame kasutajad ja nendega kaasnev
 * Autentimine ID kaardiga (6 * 1.2 = 7.2p)
 
 ##Kokku: 33.6p
-
-#Etapp 4
-#Etapp 5
-#Etapp 6
-* Päringute arvu ja mahu piiramine (6p)
-* Automaattestid (6p)
-* Jõudlustestid (6p)
-
-#Etapp 7
-Antud etapi pole hetkel midagi planeeritud. Jätame viimased kaks nädalat polstriks kui midagi peaks halvasti minema.
