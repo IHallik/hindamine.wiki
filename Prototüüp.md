@@ -1,1 +1,1 @@
-Projekti prototüüp asub [siin](https://github.com/IHallik/hindamine/tree/master/Protot%C3%BC%C3%BCp)
+Projekti prototüüp asub [siin](http://hindamine.herokuapp.com/Protot%C3%BC%C3%BCp/)
