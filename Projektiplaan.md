@@ -18,7 +18,7 @@ Lokaalses arenduses kasutame [WAMP]( http://www.wampserver.com/en/)-i mis võima
 * Administreerivad tööriistade (postituse/kommentaari kustutamine)
 
 # Etapp 2
-Antud etapis tegeleme põhiliselt sellega, et me saaks _front end_ asjad korda nii, et me ei peaks neid enam tulevikus väga muutma. Teiseks muudame andmebassi vastavaks meie projektiga, sellega kaasnevad vajadus muuta PHP koodi. Kui muudatused nii _fron-_ kui ka _back end_-is on tehtud saab ära teha esimesed kaks funktsionaalsusust, milleks oleksid postituse tegemine ja kommenteerimine.
+Antud etapis tegeleme põhiliselt sellega, et me saaks _front end_ asjad korda nii, et me ei peaks neid enam tulevikus väga muutma(keelte toe, ajax bookmarks ja muu selline). Teiseks muudame andmebassi vastavaks meie projektiga, sellega kaasnevad vajadus muuta PHP koodi. Kui muudatused nii _fron-_ kui ka _back end_-is on tehtud saab ära teha esimesed kaks funktsionaalsusust, milleks oleksid postituse tegemine ja kommenteerimine.
 
 * Andmebaasi muudatused
 * Varasema php kokku viimine andmesi muudatustega  
@@ -26,8 +26,14 @@ Antud etapis tegeleme põhiliselt sellega, et me saaks _front end_ asjad korda n
 * Varasema JS ühendamine uue _front end_-iga
 
 #Etapp 3
-Esialgne funktsionaalsus on olema kui nüüd lisame kasutajad ja nendega kaasnevad funktsionaalsused, nimelt konto loomine, postituste muutmine ja admin tööristad. Lisaks plaanime lisada kaarti, keelte toe ja muid mugavus lisasid.
+Esialgne funktsionaalsus on olema kui nüüd lisame kasutajad ja nendega kaasnevad funktsionaalsused, nimelt konto loomine, postituste muutmine ja admin tööriistad.
 
+* Kontode lisamine
+* Kontodega seonduvad võimalused
+ * Varasemate postituste muutmine
+ * Privaatsed postitused
+ * Admin kasutaja
+ 
 #Etapp 4
 #Etapp 5
 #Etapp 6
