@@ -93,7 +93,7 @@ Antud etapi pole hetkel midagi planeeritud. Jätame viimased etappid polstriks k
 
 #### Kokku: 30.6
 ### etapp 4
-
+Selles ettapis teeme ära keerukamada asjad mis on mõeldud kuuendaks etappiks.
 * Jooksvad – 12
 * Päringute arvu ja mahu piiramine  (tähtajaline, 6. etapp) -8.4
 * Automaattestid (tähtajaline, 6. etapp) - 8.4
