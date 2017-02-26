@@ -11,7 +11,7 @@
 
 2 \* 3 \* 1.6 = 9.6
 # Keerukamad võtted
-+ Rakenduse ülesseadmine testkeskkonda(tähtajaline, 2. etapp) [https://hindamine.herokuapp.com/](https://hindamine.herokuapp.com/)
++ Rakenduse ülesseadmine testkeskkonda(tähtajaline, 2. etapp) [http://letseattogether.herokuapp.com/](http://letseattogether.herokuapp.com/)
 
 1 \* 6 \* 1.2 = 7.2
 
