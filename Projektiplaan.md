@@ -8,7 +8,6 @@
 Meie veebileht hakka töötama LAMP stakil (Linux operating system, the Apache HTTP Server, MySQL database, PHP). Linux server, Apache ja PHP tuleb [Heroku]( https://www.heroku.com/) poolt. MySQL andmebaas on Heroku kolmanda osapoole poolt pakutav teenus milleks on [cleardb]( https://elements.heroku.com/addons/cleardb). 
 Lokaalses arenduses kasutame [WAMP]( http://www.wampserver.com/en/)-i mis võimaldab kasutada Apache-t, PHP ja MySQL andmebaasi Windowsi masinal.
 
-_Kuna 2 tiimi liiget peavad see semester ka lõputööd tegema, planeerisime suurema osa projektist esimeseks neljaks etapiks._
 
 # Meeskonna ja rolli kirjeldus
 
@@ -30,6 +29,9 @@ Arendamine toimub suuremas osas eraldi - vastavalt vajadusele arendame ka koos.
 * Postituste kommenteerimine
 * Konto loomine
 * Administreerivad tööriistade (postituse/kommentaari kustutamine)
+
+
+_Kuna 2 tiimi liiget peavad see semester ka lõputööd tegema, planeerisime suurema osa projektist esimeseks neljaks etapiks._
 
 # Etapp 2
 Antud etapis tegeleme põhiliselt sellega, et me saaks _front end_ asjad korda nii, et me ei peaks neid enam tulevikus väga muutma(keelte toe, ajax bookmarks ja muu selline). Teiseks muudame andmebassi vastavaks meie projektiga, sellega kaasnevad vajadus muuta PHP koodi. Kui muudatused nii _fron-_ kui ka _back end_-is on tehtud saab ära teha esimesed kaks funktsionaalsusust, milleks oleksid postituse tegemine ja kommenteerimine.
