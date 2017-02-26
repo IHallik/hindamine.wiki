@@ -37,8 +37,8 @@ Esialgne funktsionaalsus on olema kui nüüd lisame kasutajad ja nendega kaasnev
 #Etapp 4
 
 
-#Etapp 6
-Antud etapi pole hetkel midagi planeeritud. Jätame viimased kaks nädalat polstriks kui midagi peaks halvasti minema.
+#Etapp 5
+Antud etapi pole hetkel midagi planeeritud. Jätame viimased etappid polstriks kui midagi peaks halvasti minema.
 
 # Punktid
 ### etapp 1
