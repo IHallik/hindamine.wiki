@@ -16,6 +16,7 @@ Liiked:
 * Innar Hallik 
 * Mariana Urvik
 * Oliver Vinkel
+
 Meie meeskonnas tegeleb back-endiga kõige rohkem Innar. Front-endiga Mariana ja Oliver. 
 See pole paika seatud rangelt - ülesanded plaanime jagada võrdselt.
 Ametlik projektijuht puudub.
