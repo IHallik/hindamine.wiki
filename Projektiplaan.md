@@ -1,3 +1,10 @@
+# Kasutatavad tehnoloogiaid ja kodeerimiskeeled
+* HTML5
+* CSS3
+* JS + jQuery
+* PHP
+* MySQL andmebaas
+
 # Funktsionaalsus (kokku 5p)
 * Postituse tegemine
 * Positutes muutmine
@@ -14,7 +21,7 @@
 * Varasema JS ühendamine uue _front end_-iga
 
 
-## Punktid:
+### Punktid:
 * jooksvad 11
 * 40% Funktsionaalsusest 2
    * Postituse tegemine
