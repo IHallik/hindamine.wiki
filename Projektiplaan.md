@@ -17,7 +17,7 @@
 
 
 # Etapp 2
-* Andmepaasi muudatused
+* Andmebaasi muudatused
 * Varasema php kokku viimine andmesi muudatustega  
 * _Front end_ korralik loomine ja korda seadmine
 * Varasema JS ühendamine uue _front end_-iga
@@ -32,10 +32,13 @@
 
 #Etapp 3
 * Kolmanda osapoole autentimine (ja konto loomine)
-* Kaarti kasutamine
+* Kaardi kasutamine
 * 
 
 #Etapp 4
 #Etapp 5
 #Etapp 6
+* Päringute arvu ja mahu piiramine (6p)
+* Automaattestid (6p)
+* Jõudlustestid (6p)
 #Etapp 7
