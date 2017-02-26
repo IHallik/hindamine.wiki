@@ -1,1 +1,1 @@
-Projekti prototüüp asub siin
+Projekti prototüüp asub [siin](https://github.com/IHallik/hindamine/tree/master/Protot%C3%BC%C3%BCp)
