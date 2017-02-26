@@ -1,4 +1,4 @@
-Tere tulemast meie projekti wikisse!
+##Tere tulemast meie projekti wikisse!
 
 Me plaanime oma projektiks luua abivahendi, et keegi ei peaks kunagi üksinda einestama!
 Idee on luua veebirakendus, kus inimesed saavad ühenduda nii sõprade kui ka võõrastega, et minna valitud ajal valitud kohta sööma. 
