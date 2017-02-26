@@ -24,8 +24,8 @@
 
 
 ## Punktid:
-* jooksvad 12
-* 40% Funktsionaalsusest 2
+* jooksvad (12p)
+* 40% Funktsionaalsusest (2p)
    * Postituse tegemine
    * Postitusele kommenteerimine
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 
@@ -40,11 +40,15 @@
 * 
 
 #Etapp 3
-* Kolmanda osapoole autentimine (ja konto loomine)
-* Veebilehe sisu esitamine kaardil (3 * 1.2 = 3.6p)
+
+## Punktid:
+* jooksvad (12p)
 
 ### Keskmise keerukusega võtted:
-* Autentimine (3 * 1.4 = 4.2p)
+* Autentimine (3 * 1.2 = 3.6p)
+* Autoriseerimine (3 * 1.2 = 3.6p)
+* AJAX kasutamine (3 * 1.2 = 3.6p)
+* Veebilehe sisu esitamine kaardil (3 * 1.2 = 3.6p)
 
 ### Keerukamad võtted:
 * Autentimine ID kaardiga (6 * 1.2 = 7.2p)
