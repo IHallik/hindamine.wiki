@@ -12,14 +12,21 @@ _Kuna 2 tiimi liiget peavad see semester ka lõputööd tegema, planeerisime suu
 
 # Meeskonna ja rolli kirjeldus
 
+Liiked:
 * Innar Hallik 
 * Mariana Urvik
-* Oliver Vinkel 
+* Oliver Vinkel
+Meie meeskonnas tegeleb back-endiga kõige rohkem Innar. Front-endiga Mariana ja Oliver. 
+See pole paika seatud rangelt - ülesanded plaanime jagada võrdselt.
+Ametlik projektijuht puudub.
+Ülesannete jaoks loome peatselt taskid ning jagame need ära. 
+Projektile plaanime kulutada nii palju aega, et peaksime tähtaegadest kinni. Planeerime panustada rohkem aega projekti alguses 4 etappi.
+Arendamine toimub suuremas osas eraldi - vastavalt vajadusele arendame ka koos.
 
 # Funktsionaalsus
-* Postituse tegemine
-* Positutes muutmine
-* Postitusele kommenteerimine
+* Postituste tegemine
+* Postituste muutmine
+* Postituste kommenteerimine
 * Konto loomine
 * Administreerivad tööriistade (postituse/kommentaari kustutamine)
 
