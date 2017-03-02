@@ -2,7 +2,7 @@
 + Andmete salvestamine andmebaasi - toimib läbi [script.js](https://github.com/IHallik/hindamine/blob/master/scripts/script.js), [send.php](https://github.com/IHallik/hindamine/blob/master/send.php) ja [SQL spAddMessage protseduur](https://github.com/IHallik/hindamine/blob/master/SQL/spAddMessage.sql)
 + Andmebaasi andmete esitamine (sh. JOIN lause) - [SQL view](https://github.com/IHallik/hindamine/blob/master/SQL/message_view.sql)
 + Agregeeritud andmete esitamine - [SQL] (https://github.com/IHallik/hindamine/blob/master/SQL/spMostMessages.sql)
-
++ _Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele_
 3 \* 1 \* 1.6 = 4.8
 
 # Keskmise keerukusega võtted
@@ -22,4 +22,4 @@
 
 1 + 3 + 6 = 10
 
-Punktid kokku: 4.8 +  9.6 + 7.2 + 10 = 31.6
+Punktid kokku: 4.8 +  9.6 + 7.2 + 10 = 31.6 + _1.6_ = _33.2_
