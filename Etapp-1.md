@@ -3,6 +3,7 @@
 + Andmebaasi andmete esitamine (sh. JOIN lause) - [SQL view](https://github.com/IHallik/hindamine/blob/master/SQL/message_view.sql)
 + Agregeeritud andmete esitamine - [SQL] (https://github.com/IHallik/hindamine/blob/master/SQL/spMostMessages.sql)
 + __Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele__
+
 3 \* 1 \* 1.6 = 4.8
 
 # Keskmise keerukusega võtted
