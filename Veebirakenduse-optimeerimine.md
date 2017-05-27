@@ -1,0 +1,9 @@
+# Back end
+Põhiline optimeerimine, mis on tehtud serveri poolel on andmete salvestamine serverisse. Andmeid ei võeta andmebaasist vaid serverist, põhiline motivatsioon kasutada sellist lahendust oli limiteeritud ühendused arv andmebaasile. Lisaks sellele on andmed juba hoitud formaadis mida brauser oskab kasutada(json). 
+
+Andutu lahendus teeb asju kiiremaks, aga kui saiti oleks suurem kasutajaskond antud lahendus ei suudaks anda positiivset tulemust. Praegu hoiame andmeid lihtsalt tekstifialis, suurema kasutajaskonnaga tuleks see asendada mõne dünaamilisema lahendusega. Õnneks see lahendus on siiski toimiv söögikohtade hoidmiseks, kuna need on enamus ajast staatilised.
+# Front end
+Kuna projektil pole suurt front endi siis võimalikud optimeerimised on suhteliselt väiksed. Andmete laadimiseks serveris kasutame AJAX’it, niiet need laetakse peale JS sisse laadimist tausta protsessina.
+
+## Testimine
+Kasutasime Google PageSpeed Insights’i. Teenus laeb veebilehe sisse ja pakub soovitusi.
