@@ -14,4 +14,4 @@ Kui see oleks võimalik siis võiks kasutada seda järgmistel failidel: header.h
 
 ### Serveri poolne kokku pakkimine
 Heroku võimaldab selle tegemist, aga teades, kui ebastabiilne on Hekoku ei hakkanud sellega riskima.
-
+Lissaks sellele pakkisime kokku [JS](https://github.com/IHallik/hindamine/blob/master/scripts/script-min.js).
