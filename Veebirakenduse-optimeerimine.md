@@ -7,3 +7,8 @@ Kuna projektil pole suurt front endi siis võimalikud optimeerimised on suhtelis
 
 ## Testimine
 Kasutasime Google PageSpeed Insights’i. Teenus laeb veebilehe sisse ja pakub soovitusi.
+
+### Cache päiste kasutamine
+Kahjuks seda me ei saa teha, kuna [heroku ei võimalda seda teha php back end'i puhul]https://devcenter.heroku.com/articles/http-caching).
+Kui see oleks võimalik siis võiks kasutada seda järgmistel failidel: header.html, footer.html, ref.css ja script.js
+
