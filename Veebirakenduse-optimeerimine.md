@@ -15,3 +15,6 @@ Kui see oleks võimalik siis võiks kasutada seda järgmistel failidel: header.h
 ### Serveri poolne kokku pakkimine
 Heroku võimaldab selle tegemist, aga teades, kui ebastabiilne on Hekoku ei hakkanud sellega riskima.
 Lissaks sellele pakkisime kokku [JS](https://github.com/IHallik/hindamine/blob/master/scripts/script-min.js).
+
+# Tulemused
+Kuna Heroku ei võimalda teha palju siis muudatused väga ei muutnud saiti poolt antavat hinnangut, mobili rating läks 66 pealt 83 peale ja arvuti 86 pealt 93 peale.
