@@ -6,10 +6,10 @@ Andutu lahendus teeb asju kiiremaks, aga kui saiti oleks suurem kasutajaskond an
 Kuna projektil pole suurt front endi siis võimalikud optimeerimised on suhteliselt väiksed. Andmete laadimiseks serveris kasutame AJAX’it, niiet need laetakse peale JS sisse laadimist tausta protsessina.
 
 ## Testimine
-Kasutasime Google PageSpeed Insights’i. Teenus laeb veebilehe sisse ja pakub soovitusi.
+Kasutasime [Google PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)’i. Teenus laeb veebilehe sisse ja pakub soovitusi.
 
 ### Cache päiste kasutamine
-Kahjuks seda me ei saa teha, kuna [heroku]https://devcenter.heroku.com/articles/http-caching) ei võimalda seda teha php back end'i puhul.
+Kahjuks seda me ei saa teha, kuna [heroku](https://devcenter.heroku.com/articles/http-caching) ei võimalda seda teha php back end'i puhul.
 Kui see oleks võimalik siis võiks kasutada seda järgmistel failidel: header.html, footer.html, ref.css ja script.js
 
 ### Serveri poolne kokku pakkimine
