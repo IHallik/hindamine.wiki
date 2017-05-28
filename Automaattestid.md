@@ -4,7 +4,7 @@ Teenus võimaldab teha HTML requeste ja vaadata nende sisu, alates Status code'i
 
 ![example tests](https://github.com/IHallik/hindamine/blob/master/images/testing.PNG)
 
-Kasutame tegime 7 erinevat testi.
+Kasutame 7 erinevat testi.
 
 ![tests list](https://github.com/IHallik/hindamine/blob/master/images/automated%20tests.PNG)
 
