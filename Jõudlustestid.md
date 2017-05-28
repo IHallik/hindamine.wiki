@@ -1,1 +1,1 @@
-load test
+Kasutasime testimiseks [loadimpact](https://app.loadimpact.com/) teenust. Kuna Meie veebileht on suhteliselt väike ja back end on muudetud väga kiireks juba algueses. Erinevus testides oli rohkem olenev sellest millist serverit loadimpact kasutab mitte meie teenuse olekust.
